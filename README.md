@@ -32,7 +32,7 @@ There is no Python in it, no server to rent and no telemetry.
 
 ## See it in two minutes
 
-https://github.com/user-attachments/assets/63ddbbd2-36a3-4ddd-bad0-4c79c6be3e58
+https://github.com/user-attachments/assets/90376101-7b95-4c8a-bd74-e226acf21df0
 
 *A narrated tour of the window. [En español](README.es.md#míralo-en-dos-minutos) · the full [user manual](manual/README.md).*
 

@@ -31,7 +31,7 @@ vídeo, música y sonido. Todo lo escribimos desde cero en Rust, sobre MLX de Ap
 
 ## Míralo en dos minutos
 
-https://github.com/user-attachments/assets/98cb8bbe-d991-4763-8779-476d0df5cefa
+https://github.com/user-attachments/assets/2788d22b-e3eb-4047-98e5-581ef61358ae
 
 *El vídeo recorre la ventana zona por zona, con narración. [In English](README.md#see-it-in-two-minutes) · y el [manual de uso](manual/README.md) completo, que está en inglés.*
 
